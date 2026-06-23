@@ -143,9 +143,9 @@
 <sub>✦ OpenAI GPT &amp; LLM Integrations&emsp;✦ Prompt Engineering</sub><br/>
 <sub>✦ AI Chatbots &amp; Assistants&emsp;✦ Content Generation</sub><br/>
 <sub>✦ AI Workflow Automation&emsp;✦ RAG Architecture</sub><br/>
-<sub>✦ Recommendation Engines&emsp;✦ Conversational AI</sub>
+<sub>✦ Recommendation Engines&emsp;✦ Conversational AI</sub><br/>
+<sub>✦ Lovable AI&emsp;✦ Bolt AI&emsp;✦ Google AI Studio</sub>
 
-<br/>
 
 ### 💼 SaaS Expertise
 
@@ -155,24 +155,6 @@
 <sub>✦ Shopify &amp; WooCommerce&emsp;✦ Payment Systems</sub>
 
 <br/>
-
-### 🏆 Achievements
-
-<sub>✅ 15+ Production Apps Delivered</sub><br/>
-<sub>✅ 5+ Android &amp; 5+ iOS Applications</sub><br/>
-<sub>✅ AI Powered SaaS Platforms Built</sub><br/>
-<sub>✅ Shopify &amp; WooCommerce Integrations</sub><br/>
-<sub>✅ Payment &amp; Shipping Integrations</sub><br/>
-<sub>✅ Team Leadership &amp; Mentoring</sub>
-
-<br/>
-
-### 📜 Certifications
-
-<sub>🏅 Google Cloud AI Edition</sub><br/>
-<sub>🏅 Google Cloud Technical Series</sub><br/>
-<sub>🏅 Concept Explainer Marathon</sub><br/>
-<sub>🏅 Full Stack Web Dev — Masai School</sub>
 
 </td>
 
@@ -201,15 +183,21 @@
 
 <br/>
 
-### 🏅 Holopin Badges
+### 🏆 Achievements
 
-<a href="https://holopin.io/@owii8247" target="_blank">
-  <img
-    src="https://holopin.me/owii8247"
-    alt="@owii8247 Holopin Board"
-    width="100%"
-  />
-</a>
+<sub>✅ 15+ Production Apps Delivered</sub><br/>
+<sub>✅ 5+ Android &amp; 5+ iOS Applications</sub><br/>
+<sub>✅ AI Powered SaaS Platforms Built</sub><br/>
+<sub>✅ Shopify &amp; WooCommerce Integrations</sub><br/>
+<sub>✅ Payment &amp; Shipping Integrations</sub><br/>
+<sub>✅ Team Leadership &amp; Mentoring</sub>
+
+### 📜 Certifications
+
+<sub>🏅 Google Cloud AI Edition</sub><br/>
+<sub>🏅 Google Cloud Technical Series</sub><br/>
+<sub>🏅 Concept Explainer Marathon</sub><br/>
+<sub>🏅 Full Stack Web Dev — Masai School</sub>
 
 </td>
 </tr>
@@ -222,7 +210,7 @@
 <tr>
 
 <!-- YouTube -->
-<td width="42%" valign="top">
+<td width="50%" valign="top">
 
 ### 📺 Latest YouTube Videos
 
@@ -232,14 +220,14 @@
 </a><br/>
 <sub>▶ 2.1K views · 1 week ago</sub>
 
-<br/><br/>
+<br/>
 
 <a href="https://www.youtube.com/@owii_codes" target="_blank">
   <img src="https://img.shields.io/badge/React_Native_Crash_Course_2024-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="React Native"/>
 </a><br/>
 <sub>▶ 1.8K views · 2 weeks ago</sub>
 
-<br/><br/>
+<br/>
 
 <a href="https://www.youtube.com/@owii_codes" target="_blank">
   <img src="https://img.shields.io/badge/AI_Chatbot_with_OpenAI_%26_Nodejs-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="AI Chatbot"/>
@@ -247,7 +235,7 @@
 <sub>▶ 2.6K views · 3 weeks ago</sub>
 <!-- YOUTUBE:END -->
 
-<br/><br/>
+<br/>
 
 <a href="https://www.youtube.com/@owii_codes" target="_blank">
   <img src="https://img.shields.io/badge/Visit_Channel_%40owii__codes_%E2%86%92-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
@@ -256,7 +244,7 @@
 </td>
 
 <!-- Blog Posts -->
-<td width="58%" valign="top">
+<td width="50%" valign="top">
 
 ### ✍️ Latest Blog Posts
 
@@ -264,24 +252,24 @@
 <a href="https://www.naukri.com/minis/video-day-03-30-do-you-know-series-your-mongodb-database-might-already-be-slow-and-you-don-t-even-know-it-vid-808f2d19-dc30-4722-85d9-30f557b54af3?utm_source=creator_referral_program&utm_content=share_md-owais-athar" target="_blank">
   <img src="https://img.shields.io/badge/Day_03--30_MongoDB_Database_Might_Be_Slow-1a1a2e?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTMgMThoMTh2LTJIM3YyeiIgZmlsbD0id2hpdGUiLz48L3N2Zz4=&logoColor=white" alt="Blog Post 1"/>
 </a><br/>
-<sub>📌 naukri.com · May 2024</sub>
+<sub>📌 naukri.com · June 2026</sub>
 
-<br/><br/>
+<br/>
 
 <a href="https://www.naukri.com/minis/profile-pid-690373ed5132510023ec5929?utm_source=minis_creator_profile&utm_content=creator_profile_share" target="_blank">
   <img src="https://img.shields.io/badge/How_to_Build_Scalable_SaaS_with_MERN_Stack-1a1a2e?style=flat-square&logoColor=white" alt="Blog Post 2"/>
 </a><br/>
-<sub>📌 naukri.com · Apr 2024</sub>
+<sub>📌 naukri.com · June 2026</sub>
 
-<br/><br/>
+<br/>
 
 <a href="https://www.naukri.com/minis/profile-pid-690373ed5132510023ec5929?utm_source=minis_creator_profile&utm_content=creator_profile_share" target="_blank">
   <img src="https://img.shields.io/badge/AI_in_Web_Dev_--_LLMs_Chatbots_and_Beyond-1a1a2e?style=flat-square&logoColor=white" alt="Blog Post 3"/>
 </a><br/>
-<sub>📌 naukri.com · Mar 2024</sub>
+<sub>📌 naukri.com · May 2026</sub>
 <!-- BLOG-POST-LIST:END -->
 
-<br/><br/>
+<br/>
 
 <a href="https://www.naukri.com/minis/profile-pid-690373ed5132510023ec5929?utm_source=minis_creator_profile&utm_content=creator_profile_share" target="_blank">
   <img src="https://img.shields.io/badge/Read_More_on_Naukri_Creator_Hub_%E2%86%92-0073e6?style=for-the-badge&logoColor=white"/>
