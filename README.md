@@ -79,7 +79,7 @@
 
 ### ⭐ Featured Projects
 
-<a href="https://owii8247.github.io" target="_blank"><b>🚀 ThreeView AI</b></a>&nbsp;&nbsp;[![](https://img.shields.io/badge/LIVE-00d26a?style=flat-square)](https://owii8247.github.io)<br/>
+<a href="https://threeview.ai" target="_blank"><b>🚀 ThreeView AI</b></a>&nbsp;&nbsp;[![](https://img.shields.io/badge/LIVE-00d26a?style=flat-square)](https://threeview.ai)<br/>
 <sub>AI-Powered 3D Product Visualization SaaS</sub><br/>
 <sub>
 [![React](https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61DAFB)](https://owii8247.github.io)
@@ -91,7 +91,7 @@
 
 <br/>
 
-<a href="https://owii8247.github.io" target="_blank"><b>🎓 Team Hub LMS</b></a>&nbsp;&nbsp;[![](https://img.shields.io/badge/LIVE-00d26a?style=flat-square)](https://owii8247.github.io)<br/>
+<a href="https://new-teamhub.technocratshorizons.com" target="_blank"><b>🎓 Team Hub LMS</b></a>&nbsp;&nbsp;[![](https://img.shields.io/badge/LIVE-00d26a?style=flat-square)](https://new-teamhub.technocratshorizons.com)<br/>
 <sub>AI-Powered Learning Management System</sub><br/>
 <sub>
 [![React](https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61DAFB)](https://owii8247.github.io)
@@ -102,7 +102,7 @@
 
 <br/>
 
-<a href="https://owii8247.github.io" target="_blank"><b>🛒 Nippon Ply</b></a>&nbsp;&nbsp;[![](https://img.shields.io/badge/LIVE-00d26a?style=flat-square)](https://owii8247.github.io)<br/>
+<a href="https://stage.nipponhome.in" target="_blank"><b>🛒 Nippon Ply</b></a>&nbsp;&nbsp;[![](https://img.shields.io/badge/LIVE-00d26a?style=flat-square)](https://stage.nipponhome.in/)<br/>
 <sub>Multi-Vendor E-Commerce Platform</sub><br/>
 <sub>
 [![React](https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61DAFB)](https://owii8247.github.io)
