@@ -192,6 +192,8 @@
 
 ### 📜 Certifications
 
+<sub>🏅 AI For Business Leaders - Outskill</sub><br/>
+<sub>🏅 Dockers & Kubernetes - Scaler</sub><br/>
 <sub>🏅 Google Cloud AI Edition</sub><br/>
 <sub>🏅 Google Cloud Technical Series</sub><br/>
 <sub>🏅 Concept Explainer Marathon</sub><br/>
