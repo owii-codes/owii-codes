@@ -113,8 +113,6 @@
 
 <br/>
 
-<sub>🔗 <a href="https://owii8247.github.io" target="_blank">View all on Portfolio →</a></sub>
-
 </td>
 
 <!-- ─────────── COL 2 : TECH STACK + EXPERTISE ─────────── -->
