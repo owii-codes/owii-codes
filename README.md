@@ -22,9 +22,9 @@
 <!-- ████████████████████ SOCIAL BADGES ████████████████████ -->
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://owii8247.github.io)&nbsp;
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://owii-codes.github.io)&nbsp;
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-owais-athar-a16337a2)&nbsp;
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/owii8247)&nbsp;
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/owii-codes)&nbsp;
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@owii_codes)&nbsp;
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/owii_codes)&nbsp;
 [![Naukri](https://img.shields.io/badge/Naukri_Creator-0073e6?style=for-the-badge&logoColor=white)](https://www.naukri.com/minis/profile-pid-690373ed5132510023ec5929?utm_source=minis_creator_profile&utm_content=creator_profile_share)
@@ -33,9 +33,9 @@
 
 <!-- PROFILE METRICS -->
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=owii8247&label=Profile+Views&color=00c2ff&style=flat-square"/>&nbsp;
-  <img src="https://img.shields.io/github/followers/owii8247?label=Followers&color=00c2ff&style=flat-square"/>&nbsp;
-  <img src="https://img.shields.io/github/stars/owii8247?affiliations=OWNER&label=Stars&color=00c2ff&style=flat-square"/>
+  <img src="https://komarev.com/ghpvc/?username=owii-codes&label=Profile+Views&color=00c2ff&style=flat-square"/>&nbsp;
+  <img src="https://img.shields.io/github/followers/owii-codes?label=Followers&color=00c2ff&style=flat-square"/>&nbsp;
+  <img src="https://img.shields.io/github/stars/owii-codes?affiliations=OWNER&label=Stars&color=00c2ff&style=flat-square"/>
 </div>
 
 <br/>
@@ -47,7 +47,7 @@
 
 | 🚀 Experience | 💼 Projects | 🤖 Android | 🍎 iOS | 🧠 AI/LLM | ❤️ Passion |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| **3+ Years** | **15+ Delivered** | **5+ Apps** | **5+ Apps** | **Integrated** | **100%** |
+| **3.7+ Years** | **15+ Delivered** | **5+ Apps** | **5+ Apps** | **Integrated** | **100%** |
 
 </div>
 
@@ -82,11 +82,11 @@
 <a href="https://threeview.ai" target="_blank"><b>🚀 ThreeView AI</b></a>&nbsp;&nbsp;[![](https://img.shields.io/badge/LIVE-00d26a?style=flat-square)](https://threeview.ai)<br/>
 <sub>AI-Powered 3D Product Visualization SaaS</sub><br/>
 <sub>
-[![React](https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61DAFB)](https://owii8247.github.io)
-[![TS](https://img.shields.io/badge/TypeScript-007acc?style=flat-square&logo=typescript&logoColor=white)](https://owii8247.github.io)
-[![Node](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)](https://owii8247.github.io)
-[![Supabase](https://img.shields.io/badge/Supabase-3ecf8e?style=flat-square&logo=supabase&logoColor=white)](https://owii8247.github.io)
-[![AWS](https://img.shields.io/badge/AWS-232f3e?style=flat-square&logo=amazonwebservices&logoColor=white)](https://owii8247.github.io)
+[![React](https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61DAFB)](https://owii-codes.github.io)
+[![TS](https://img.shields.io/badge/TypeScript-007acc?style=flat-square&logo=typescript&logoColor=white)](https://owii-codes.github.io)
+[![Node](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)](https://owii-codes.github.io)
+[![Supabase](https://img.shields.io/badge/Supabase-3ecf8e?style=flat-square&logo=supabase&logoColor=white)](https://owii-codes.github.io)
+[![AWS](https://img.shields.io/badge/AWS-232f3e?style=flat-square&logo=amazonwebservices&logoColor=white)](https://owii-codes.github.io)
 </sub>
 
 <br/>
@@ -94,10 +94,10 @@
 <a href="https://new-teamhub.technocratshorizons.com" target="_blank"><b>🎓 Team Hub LMS</b></a>&nbsp;&nbsp;[![](https://img.shields.io/badge/LIVE-00d26a?style=flat-square)](https://new-teamhub.technocratshorizons.com)<br/>
 <sub>AI-Powered Learning Management System</sub><br/>
 <sub>
-[![React](https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61DAFB)](https://owii8247.github.io)
-[![Node](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)](https://owii8247.github.io)
-[![MongoDB](https://img.shields.io/badge/MongoDB-47a248?style=flat-square&logo=mongodb&logoColor=white)](https://owii8247.github.io)
-[![AWS](https://img.shields.io/badge/AWS-232f3e?style=flat-square&logo=amazonwebservices&logoColor=white)](https://owii8247.github.io)
+[![React](https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61DAFB)](https://owii-codes.github.io)
+[![Node](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)](https://owii-codes.github.io)
+[![MongoDB](https://img.shields.io/badge/MongoDB-47a248?style=flat-square&logo=mongodb&logoColor=white)](https://owii-codes.github.io)
+[![AWS](https://img.shields.io/badge/AWS-232f3e?style=flat-square&logo=amazonwebservices&logoColor=white)](https://owii-codes.github.io)
 </sub>
 
 <br/>
@@ -105,10 +105,10 @@
 <a href="https://stage.nipponhome.in" target="_blank"><b>🛒 Nippon Ply</b></a>&nbsp;&nbsp;[![](https://img.shields.io/badge/LIVE-00d26a?style=flat-square)](https://stage.nipponhome.in/)<br/>
 <sub>Multi-Vendor E-Commerce Platform</sub><br/>
 <sub>
-[![React](https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61DAFB)](https://owii8247.github.io)
-[![Node](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)](https://owii8247.github.io)
-[![MongoDB](https://img.shields.io/badge/MongoDB-47a248?style=flat-square&logo=mongodb&logoColor=white)](https://owii8247.github.io)
-[![Razorpay](https://img.shields.io/badge/Razorpay-02042b?style=flat-square&logo=razorpay&logoColor=white)](https://owii8247.github.io)
+[![React](https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61DAFB)](https://owii-codes.github.io)
+[![Node](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)](https://owii-codes.github.io)
+[![MongoDB](https://img.shields.io/badge/MongoDB-47a248?style=flat-square&logo=mongodb&logoColor=white)](https://owii-codes.github.io)
+[![Razorpay](https://img.shields.io/badge/Razorpay-02042b?style=flat-square&logo=razorpay&logoColor=white)](https://owii-codes.github.io)
 </sub>
 
 <br/>
@@ -162,19 +162,19 @@
 ### 📊 GitHub Stats
 
 <img
-  src="https://github-readme-stats.vercel.app/api?username=owii8247&show_icons=true&theme=tokyonight&hide_border=true&hide_title=true&rank_icon=github&include_all_commits=true&count_private=true"
+  src="https://github-readme-stats.vercel.app/api?username=owii-codes&show_icons=true&theme=tokyonight&hide_border=true&hide_title=true&rank_icon=github&include_all_commits=true&count_private=true"
   width="100%"
   alt="GitHub Stats"
 />
 
 <img
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=owii8247&layout=compact&theme=tokyonight&hide_border=true&langs_count=6"
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=owii-codes&layout=compact&theme=tokyonight&hide_border=true&langs_count=6"
   width="100%"
   alt="Top Languages"
 />
 
 <img
-  src="https://streak-stats.demolab.com/?user=owii8247&theme=tokyonight&hide_border=true"
+  src="https://streak-stats.demolab.com/?user=owii-codes&theme=tokyonight&hide_border=true"
   width="100%"
   alt="GitHub Streak"
 />
@@ -284,7 +284,7 @@
 <!-- ████████████████████ CONTRIBUTION GRAPH ████████████████████ -->
 <div align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=owii8247&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution+Graph"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=owii-codes&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution+Graph"
     width="100%"
     alt="Contribution Graph"
   />
@@ -297,14 +297,14 @@
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/owii8247/owii8247/output/github-contribution-grid-snake-dark.svg"
+      srcset="https://raw.githubusercontent.com/owii-codes/owii-codes/output/github-contribution-grid-snake-dark.svg"
     />
     <source
       media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/owii8247/owii8247/output/github-contribution-grid-snake.svg"
+      srcset="https://raw.githubusercontent.com/owii-codes/owii-codes/output/github-contribution-grid-snake.svg"
     />
     <img
-      src="https://raw.githubusercontent.com/owii8247/owii8247/output/github-contribution-grid-snake.svg"
+      src="https://raw.githubusercontent.com/owii-codes/owii-codes/output/github-contribution-grid-snake.svg"
       alt="GitHub Contribution Snake Animation"
       width="94%"
     />
@@ -326,14 +326,14 @@
 <a href="https://www.linkedin.com/in/md-owais-athar-a16337a2" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>&nbsp;
-<a href="https://github.com/owii8247" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-owii8247-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://github.com/owii-codes" target="_blank">
+  <img src="https://img.shields.io/badge/GitHub-owii-codes-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<a href="https://owii8247.github.io" target="_blank">
-  <img src="https://img.shields.io/badge/Portfolio-owii8247.github.io-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+<a href="https://owii-codes.github.io" target="_blank">
+  <img src="https://img.shields.io/badge/Portfolio-owii-codes.github.io-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>&nbsp;
 <a href="https://www.youtube.com/@owii_codes" target="_blank">
   <img src="https://img.shields.io/badge/YouTube-%40owii__codes-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
